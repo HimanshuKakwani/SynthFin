@@ -1,0 +1,7 @@
+Cov_Mode,Strategy,ADMM_CAGR,PDHG_CAGR,CAGR_Diff_pp,ADMM_Turn,PDHG_Turn,Max_Weight_Diff,Max_Obj_Diff,Max_Simplex_Viol,Max_Cap_Viol,Mean_Active_N,Mean_Max_W,Cap_Pinned_Frac
+daily,XGB_Risk,4.7965,4.7965,0.0,110.3585,110.3585,2.78e-17,3.47e-18,0.00e+00,0.00e+00,5.0,0.2,1.0
+daily,XGB_TurnoverAware,2.019,2.0191,7e-05,70.6583,70.6585,2.65e-04,7.31e-07,0.00e+00,0.00e+00,5.9,0.2,0.2708
+horizon_scaled,XGB_Risk,4.2651,4.2651,0.0,110.8336,110.8336,5.98e-08,8.67e-18,0.00e+00,0.00e+00,5.31,0.2,0.7083
+horizon_scaled,XGB_TurnoverAware,2.0595,2.0595,0.0,70.4006,70.4006,9.03e-10,3.07e-11,0.00e+00,0.00e+00,6.02,0.2,0.1458
+lw_horizon,XGB_Risk,4.4295,4.4295,0.0,110.2687,110.2687,1.16e-07,3.64e-17,0.00e+00,0.00e+00,5.38,0.2,0.6458
+lw_horizon,XGB_TurnoverAware,2.1986,2.1986,0.0,69.9659,69.9659,5.10e-10,6.61e-12,0.00e+00,0.00e+00,6.12,0.2,0.125

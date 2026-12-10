@@ -1,0 +1,7 @@
+Cov_Mode,Test_Year,Selected_Gamma,Val_Sharpe,OOS_CAGR_pct,OOS_Sharpe,OOS_Turn_pct,N
+daily,2023,0.005,0.488,18.07,1.268,81.52,48
+daily,2024,0.0025,1.159,15.35,1.053,97.71,49
+daily,2025,0.0025,0.962,1.76,0.289,90.15,48
+horizon_scaled,2023,0.005,0.419,18.2,1.296,81.55,48
+horizon_scaled,2024,0.0025,1.116,14.81,1.014,96.4,49
+horizon_scaled,2025,0.0025,0.936,2.33,0.322,90.12,48
