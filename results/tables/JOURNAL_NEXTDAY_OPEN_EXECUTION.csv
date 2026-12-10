@@ -1,0 +1,13 @@
+Sample,Execution,Strategy,N,CAGR_pct,Vol_pct,Sharpe,Sortino,MaxDD_pct,Turn_pct,Cost_pct,CAGR_CI_Lo,CAGR_CI_Hi,Sharpe_CI_Lo,Sharpe_CI_Hi
+2025,NextDay_Open,BuyHold,48,9.59,11.38,0.871,1.719,-6.33,2.08,0.1,,,,
+2025,NextDay_Open,EqualWeight,48,9.23,11.37,0.842,1.616,-6.58,3.85,0.18,,,,
+2025,NextDay_Open,RiskOnly,48,13.76,11.32,1.212,2.286,-6.28,22.7,1.09,,,,
+2025,NextDay_Open,XGB_EqualWeight,48,9.6,13.25,0.798,1.519,-7.23,81.9,3.93,,,,
+2025,NextDay_Open,XGB_Risk,48,2.97,14.73,0.364,0.788,-8.31,110.84,5.32,,,,
+2025,NextDay_Open,XGB_TurnoverAware,48,1.67,14.03,0.285,0.585,-9.48,70.48,3.38,,,,
+Pooled_2022_2025,NextDay_Open,BuyHold,196,14.53,12.71,1.182,1.928,-14.57,0.51,0.1,3.22,29.05,0.31,2.09
+Pooled_2022_2025,NextDay_Open,EqualWeight,196,14.4,12.48,1.193,1.968,-13.58,2.43,0.48,3.07,28.83,0.31,2.13
+Pooled_2022_2025,NextDay_Open,RiskOnly,196,15.28,12.53,1.214,1.991,-12.41,23.91,4.69,2.53,30.17,0.26,2.25
+Pooled_2022_2025,NextDay_Open,XGB_EqualWeight,196,11.37,13.3,0.944,1.641,-16.8,76.92,15.08,-0.31,26.78,0.04,1.86
+Pooled_2022_2025,NextDay_Open,XGB_Risk,196,8.55,14.72,0.69,1.207,-19.46,117.78,23.09,-3.05,23.89,-0.14,1.52
+Pooled_2022_2025,NextDay_Open,XGB_TurnoverAware,196,8.13,14.97,0.655,1.068,-20.14,61.09,11.97,-4.8,25.1,-0.27,1.55

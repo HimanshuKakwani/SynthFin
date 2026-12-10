@@ -27,6 +27,7 @@ python research/experiments/expanded_universe_robustness.py
 ```bash
 python3 research/experiments/journal_extensions.py
 python3 research/experiments/journal_audit_v2.py
+python3 research/experiments/journal_execution_timing.py
 ```
 
 ## 3. Output CSV Manifest
@@ -41,6 +42,8 @@ python3 research/experiments/journal_audit_v2.py
 | `JOURNAL_HORIZON_SCALED_SIG.csv` | Paired portfolio significance (`N = 48` and `N = 196`) with Cohen's $d_z$, circular block-bootstrap 95% CIs, paired $t$, lag-4 HAC $t$, and Holm–Bonferroni adjusted $p$-values ($m = 4$ family) |
 | `JOURNAL_HORIZON_SCALED_ROBUST.csv` | 50-stock 2025, yearly `2022–2025` (Moderate), Top-$K$ (`K = 5, 10, 15`), rebalancing cadence (`h = 1, 5, 10`d), 0–50 bps cost sweep (Moderate), and square-root market-impact sweep (`0–2,000M` INR AUM) |
 | `JOURNAL_NESTED_GAMMA.csv` | Strictly nested expanding $\gamma$ calibration (`2023–2025` OOS) vs. frozen $\gamma = 0.02$ |
+| `JOURNAL_NEXTDAY_OPEN_EXECUTION.csv` | Strictly causal next-day open (`O_{t+1} -> O_{t+h+1}`) execution robustness across 2025 (`N = 48`) and pooled `2022–2025` (`N = 196`) |
+| `JOURNAL_NEXTDAY_OPEN_SIG.csv` | Paired statistical significance ($m = 4$ family, block-bootstrap CIs, paired $t$, lag-4 HAC, Holm–Bonferroni) under next-day open execution |
 
 ## 4. Release Tagging Before Journal Submission
 Before submitting the final manuscript, commit the new scripts and CSVs to `https://github.com/HimanshuKakwani/SynthFin` and tag the exact submission commit:
